@@ -5,6 +5,8 @@
 
 This was a one-day project, it is far from perfect. The python script `mongol_blockstomake.py` uses the [subprocess module](https://docs.python.org/3/library/subprocess.html) to call OpenSCAD via its command-line interface. It requires a new enough version of [OpenSCAD nightly](https://openscad.org/downloads.html#snapshots)<sup>[1]</sup> that it supports the `unicode-identifiers` and `object-function` flags. It will generate STL files in a folder marked `out`. I think at the moment it's configured to generate the STLs for the fridge-magnet version of the print; there is a trivial change to make on some lines of the python script in order to generate the snap-together prints instead.
 
+I tried to cover the whole of clear script used for the Mongolian language. I did not try to include characters unique to Manchu, Todo, Galik, Xibe, &c., but there is no technical reason why those could not be added.
+
 The outcome of this script will vary depending on the shaping rules of your particular Mongol font. I have not verified this, but I think Mongolian Baiti v5.53 (which comes with Windows 10) and Mongolian Baiti v5.54 (which was only distributed in a Windows 11 update) will have different results on at least three characters. "Font updates introduce breaking changes" is one of the reasons I'm so fascinated by digital Mongolian.
 
 I manually specified the locations of the "bridges" for glyphs like [sha](https://en.wikipedia.org/wiki/Sha_(Mongolic)) that have extra dots, so if you change the font you may also need to change the bridge locations.
